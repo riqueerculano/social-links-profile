@@ -37,8 +37,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/riqueerculano/social-links-profile)
-- Live Site URL: Coming soon.
+- Solution URL: [Social links profile](https://www.frontendmentor.io/solutions/social-links-profile-ZFuD_5SgJA)
+- Live Site URL: [Social links profile](https://riqueerculano.github.io/social-links-profile/)
 
 ## My process
 
@@ -77,13 +77,13 @@ I also learned how margin and gap can work together and how to organize spacing 
 
 ### Continued development
 
-I want to continue improving my Front-End development skills by focusing on:
+I want to continue improving my Front-End skills by focusing on:
 
-- Advanced CSS and responsive layouts.
-- JavaScript fundamentals (ES6+).
-- Accessibility and semantic HTML.
-- Component-based development with React.
-- Building more complex portfolio projects.
+- Testing hover and focus states across different screen sizes.
+- Improving responsive layout decisions.
+- Writing cleaner and more maintainable CSS.
+- Practicing JavaScript fundamentals (ES6+).
+- Learning React after strengthening my HTML and CSS foundations.
 
 ### Useful resources
 
